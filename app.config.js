@@ -59,7 +59,7 @@ module.exports = {
         {
           ios: {
             useFrameworks: "static",
-            forceStaticLinking: ["RNFBApp", "RNFBFirestore"],
+            forceStaticLinking: ["RNFBApp", "RNFBFirestore"], // ビルドエラー回避のために追加
           },
         },
       ],
